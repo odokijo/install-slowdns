@@ -4,24 +4,43 @@ Error UDP :53 is already in use by another process terjadi karena port 53 (port 
 ---------------------------------------
 1. Cari Proses yang Memakai Port 53
 
-Linux: Jalankan `sudo ss -ulnp 'sport = :53' `
-atau `sudo lsof -i UDP:53.`
-
+Linux: Jalankan 
+`
+sudo ss -ulnp 'sport = :53,
+'
+atau 
+`
+sudo lsof -i UDP:53.
+`
+--------------------------------------
 Windows (PowerShell as Admin): Jalankan Get-NetUDPEndpoint -LocalPort 53 lalu cek PID-nya dengan Get-Process -Id <PID>.
 
-macOS: Jalankan sudo lsof -i UDP:53. [1, 2, 3, 4]
----------------------------------------
-jika muncul pid ini dan pid itu, berupa angka,
-cari tahu di google, cara mematksn pid itu
+macOS: Jalankan 
+'
+sudo lsof -i UDP:53. [1, 2, 3, 4]
+'
 
+---------------------------------------
+> jika muncul pid ini dan pid itu, berupa angka,
+> cari tahu di google, cara mematksn pid itu
+> tahap penghapusan port 53 harus selesai dulu.
+> 
 ---------------------------------------
 2. Bebaskan Port 53
-
+--------------------------------------
 >Di Linux (systemd-resolved): 
 >Sering kali systemd-resolved pemakai port ini. 
 >Edit `/etc/systemd/resolved.conf`, ubah
-> #DNSStubListener=yes menjadi
+> #DNSStubListener=yes menjadi/change
 > DNSStubListener=no, lalu jalankan
+>
+```bash
+sudo nano /etc/systemd/resolved.conf
+```
+
+```bash
+DNSStubListener=no
+```
 
 ``` bash
 sudo systemctl restart systemd-resolved
@@ -95,7 +114,7 @@ Baca dulu disini, untuk lebih jelasnya:
 _______________________________________
 https://github.com/odokijo/dnstt
 
-=======================================
+==================================
 > daftar dulu di aws amazon com,
 > dapat kredit 100 untuk membeli vps lightsail ($7/month) (7/bulan).
 > baca dibawah ini=
