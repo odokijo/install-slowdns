@@ -22,12 +22,15 @@ cari tahu di google, cara mematksn pid itu
 >Edit `/etc/systemd/resolved.conf`, ubah
 > #DNSStubListener=yes menjadi
 > DNSStubListener=no, lalu jalankan
+
 ``` bash
-sudo systemctl restart systemd-resolved```
+sudo systemctl restart systemd-resolved
+```
 
 ----------------------------------------
 Tahap Install SlowDns / dnstt
 ----------------------------------------
+ 
  ```bash
 mkdir -p /root/slowdns && cd slowdns
 ```
@@ -49,11 +52,11 @@ akan muncul opsi pilihan:
 >2. uninstall
 
 pilih 
->1
->auto
->53
->NS-domain-milikmu
->127.0.0.1:22
+> 1
+> auto
+> 53
+> NS-domain-milikmu
+> 127.0.0.1:22
 ________________________________________
 ambil public key dengan code ini:
 
