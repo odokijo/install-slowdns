@@ -36,7 +36,7 @@ mkdir -p /root/slowdns && cd slowdns
 ```
 
  ```bash
- wget https://raw.githubusercontent.com/odokijo/dnstt/refs/heads/main/slowdns-linux-amd64.tar.gz
+ wget https://raw.githubusercontent.com/odokijo/install-slowdns/refs/heads/main/slowdns-linux-amd64.tar.gz
 ```
 
  ```bash
@@ -48,22 +48,25 @@ bash /root/slowdns/install.sh
 ```
 ________________________________________
 akan muncul opsi pilihan:
+________________________________________
 >1. install
 >2. uninstall
-
+________________________________________
 pilih 
-> 1
-> auto
-> 53
-> NS-domain-milikmu
-> 127.0.0.1:22
+________________________________________
+>1. 1
+>2. auto
+>3. 53
+>4. NS-domain-milikmu
+>5. 127.0.0.1:22
 ________________________________________
 ambil public key dengan code ini:
+________________________________________
 
 ```bash
 cat /root/slowdns/server.pub
 ```
-
+________________________________________
 >copy public key, beralih masuk ke http custom apk,/ xveon apk / 1FTunnel-apk 
 >paste di httpCustom, SSH, slowdns , bagian pubkey
 >kemudian, isi domainSSH:22
