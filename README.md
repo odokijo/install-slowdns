@@ -89,16 +89,19 @@ _______________________________________
 Lanjutkan baca kesini, untuk tutorial bikin username dan password
 _______________________________________
 https://github.com/odokijo/cara-buat-user-password-di-ssh
-<https://github.com/odokijo/cara-buat-user-password-di-ssh>
+
 _______________________________________
 Baca dulu disini, untuk lebih jelasnya:
 _______________________________________
 https://github.com/odokijo/dnstt
-<https://github.com/odokijo/dnstt>
+
 =======================================
-daftar disini, dapat kredit 100 untuk membeli vps lightsail ($7/month) (7/bulan)
+> daftar dulu di aws amazon com,
+> dapat kredit 100 untuk membeli vps lightsail ($7/month) (7/bulan).
+> baca dibawah ini=
 _______________________________________
 https://musaamin.web.id/cara-membuat-vps-di-aws-dengan-ec2/
 
 _______________________________________
+https://github.com/rashmidesai09/Create-Amazon-EC2-instance
 _______________________________________
