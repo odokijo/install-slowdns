@@ -3,22 +3,17 @@ _______________________________________
 Error UDP :53 is already in use by another process terjadi karena port 53 (port standar DNS) sudah dipakai oleh aplikasi atau layanan lain di sistem Anda. [1, 2, 3]
 ---------------------------------------
 1. Cari Proses yang Memakai Port 53
-
-Linux: Jalankan 
-`
-sudo ss -ulnp 'sport = :53,
-'
-atau 
-`
-sudo lsof -i UDP:53.
-`
 --------------------------------------
-Windows (PowerShell as Admin): Jalankan Get-NetUDPEndpoint -LocalPort 53 lalu cek PID-nya dengan Get-Process -Id <PID>.
+Linux: Jalankan 
+`sudo ss -ulnp 'sport = :53,`
+atau 
+`sudo lsof -i UDP:53.`
+--------------------------------------
+Windows (PowerShell as Admin): Jalankan `Get-NetUDPEndpoint -LocalPort 53` lalu cek PID-nya dengan Get-Process -Id <PID>.
 
+--------------------------------------
 macOS: Jalankan 
-'
-sudo lsof -i UDP:53. [1, 2, 3, 4]
-'
+`sudo lsof -i UDP:53. [1, 2, 3, 4]`
 
 ---------------------------------------
 > jika muncul pid ini dan pid itu, berupa angka,
